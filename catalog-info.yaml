@@ -1,0 +1,13 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: doc_test_service
+  description: doc test
+  annotations:
+    github.com/project-slug: krishnabrp/doc_test_service
+    backstage.io/techdocs-ref: dir:.
+spec:
+  type: service
+  owner: rk
+  lifecycle: experimental
+
